@@ -1,0 +1,12 @@
+{
+  "name": "ecommerce-prompts-local",
+  "interface": { "displayName": "电商视频提示词 · 本地安装包" },
+  "plugins": [
+    {
+      "name": "ecommerce-prompts",
+      "source": { "source": "local", "path": "./ecommerce-prompts" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

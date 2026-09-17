@@ -1,0 +1,114 @@
+电商视频提示词工作台：有限使用与禁止转售许可证 1.0
+Ecommerce Video Prompt Workbench — Limited Use and No Resale License 1.0
+
+Copyright (c) 2026 冰河 / binghe1980. 保留所有未明确授予的权利。
+Copyright (c) 2026 Binghe / binghe1980. All rights not expressly granted are reserved.
+
+中文条款 / Chinese terms
+
+1. 适用范围
+本许可证适用于本项目作者有权许可的软件、源代码、构建产物及随附文档
+（合称“本软件”）。第三方组件不受本许可证重新授权，仍适用其各自原有
+许可证；相关声明见 THIRD-PARTY-NOTICES.txt。
+
+2. 允许的使用
+在遵守本许可证的前提下，你可以免费查看、下载、运行、研究及修改本软件，
+用于个人学习、自用，或你所在商家／组织的内部使用，包括为自己的商品制作
+带货脚本、分镜、提示词与营销内容。此类商家自用不因具有商业目的而被禁止。
+你可以非收费地分享原版或修改版，但必须完整保留本许可证、版权声明及第三方
+声明，注明原项目来源，并清楚标明修改版不是作者发布的原版。
+
+3. 未经作者另行书面许可，禁止的行为
+- 出售、转售、出租、收费再许可或收费分发本软件或其修改版。
+- 对本软件收取下载费、解锁费、订阅费、安装费或代部署费用；以付费会员、
+  课程、商品捆绑等形式把软件访问或交付作为收费项目的一部分。
+- 将本软件或其实质性代码／功能改装、嵌入、包装成收费插件、应用、平台、
+  SaaS、API 或其他收费产品／服务，或以收费方式向第三方提供其功能。
+- 删除或规避本许可证、版权声明、来源说明，或谎称自己为原作者／官方发行方。
+通过改名、修改界面、重新打包、代理交付或捆绑交付不能免除上述限制。
+
+4. 产出内容与素材
+本许可证约束本软件，不因使用本软件就要求用户把自行创作的脚本、分镜、提示词
+或营销内容按本许可证分发，也不禁止将其用于自己的商品营销。此条不允许通过
+交付软件本身或提供其收费访问来规避第 3 条。作者不取得用户输入及产出的所有权，
+也不保证其具有可授予的版权或不侵犯第三方权利；用户仍须遵守模型服务条款、
+素材授权、平台规则和适用法律。
+
+5. 来源、品牌与其他权利
+保留原项目链接：https://github.com/binghe1980/ecommerce-video-prompts
+可以为真实介绍、非收费分享或注明来源展示项目名称、Logo 和 Banner，但不得
+暗示作者为你的产品、修改版或服务背书。本许可证不授予其他商标或专利权。
+法律规定的使用例外及 GitHub 服务条款授予的查看／站内 Fork 权利不受影响。
+
+6. 违约与免责
+违反本许可证时，本许可证授予你的使用权终止；你应停止未经授权的使用与分发。
+本软件按“现状”提供，不作任何明示或默示保证，包括适销性、特定用途适用性及
+不侵权保证。在适用法律允许的最大范围内，作者不承担因本软件或其使用产生的
+索赔或损害责任。本软件不保证生成质量、平台审核、销量或投放收益。
+
+7. 其他授权
+超出上述范围的用途，须先获得作者书面许可；可通过原项目的 GitHub 联系作者。
+本许可证属于自定义限制性许可，不是 OSI 批准的开源许可证。公开仓库不表示
+放弃版权或允许任意商业化。中文与英文解释冲突时以中文条款为准。
+
+English translation
+
+1. Scope
+This license covers the software, source code, builds and accompanying documentation
+that the project author has the right to license (the "Software"). Third-party
+components retain their original licenses and are not relicensed by this document.
+See THIRD-PARTY-NOTICES.txt for their notices.
+
+2. Permitted use
+Subject to these terms, you may view, download, run, study and modify the Software
+without a fee for personal learning, your own use or internal use by your merchant
+business or organization, including creating sales scripts, storyboards, prompts and
+marketing content for your own products. Such internal merchant use is permitted
+even when it has a commercial purpose.
+You may share original or modified copies without charge, provided that you retain
+this entire license, copyright notices and third-party notices, identify the original
+project, and clearly distinguish modified copies from the author's official release.
+
+3. Prohibited without separate written permission from the author
+- Selling, reselling, renting, paid sublicensing or paid distribution of the Software
+  or modified versions.
+- Charging for downloads, unlocking, subscriptions, installation or deployment of
+  the Software, including bundling software access or delivery into paid memberships,
+  courses or other purchases.
+- Modifying, embedding or packaging the Software or its substantial code/features
+  into paid plugins, applications, platforms, SaaS, APIs or other paid products or
+  services, or providing its functionality to third parties for a fee.
+- Removing or evading the license, copyright or attribution, or falsely claiming to
+  be the original author or official distributor.
+Renaming, restyling, repackaging, proxy delivery or bundling does not waive these limits.
+
+4. Outputs and materials
+This license governs the Software. It does not require independently created scripts,
+storyboards, prompts or marketing content to be distributed under this license, nor
+does it prohibit using those outputs to market your own products. This does not allow
+delivery of the Software or paid access to it to circumvent section 3. The author
+does not take ownership of user inputs or outputs and does not warrant copyright
+eligibility or non-infringement. Users remain responsible for model-service terms,
+material permissions, platform rules and applicable law.
+
+5. Attribution, branding and other rights
+Retain the original project link: https://github.com/binghe1980/ecommerce-video-prompts
+The name, logo and banner may be shown for truthful product coverage, free sharing
+or attribution, without suggesting endorsement of your product, modification or
+service. No other trademark or patent rights are granted. Statutory exceptions and
+viewing/forking rights granted under GitHub's terms of service are not restricted.
+
+6. Termination and disclaimer
+Rights granted under this license terminate upon violation. You must cease
+unauthorized use and distribution. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT
+EXPRESS OR IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR IS
+NOT LIABLE FOR CLAIMS OR DAMAGES ARISING FROM THE SOFTWARE OR ITS USE. No generation
+quality, platform approval, sales or advertising returns are guaranteed.
+
+7. Other permissions
+Uses outside this grant require prior written permission; contact the author through
+the original GitHub project. This is a custom restrictive license, not an
+OSI-approved open-source license. Public visibility is not a copyright waiver or
+unrestricted permission to commercialize the Software. The Chinese terms prevail
+if the Chinese and English interpretations conflict.

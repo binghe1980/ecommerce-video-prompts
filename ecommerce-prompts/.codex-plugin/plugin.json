@@ -1,0 +1,19 @@
+{
+  "name": "ecommerce-prompts",
+  "version": "0.5.9",
+  "description": "基于真实商品资料，产出带货内容策略、分段提示词与意图注释；不生成或操作视频。",
+  "author": {
+    "name": "冰河"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "电商视频提示词",
+    "shortDescription": "把真实卖点变成高密度带货提示词。",
+    "longDescription": "中文智能内容工作台：后台策划、多套脚本分镜、按需六模块提示词、意图注释与导出。使用Codex AI，不要求第三方模型密钥，不操作视频，也不反推人物。",
+    "developerName": "冰河",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": ["打开电商视频提示词工作台，开始一个商品项目。", "继续我的电商视频提示词项目。", "检查我的带货提示词并导出完整内容包。"],
+    "brandColor": "#348FE7"
+  }
+}

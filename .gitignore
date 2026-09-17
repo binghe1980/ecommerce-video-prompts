@@ -1,0 +1,14 @@
+node_modules/
+.workbench-data/
+.runtime/
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.p12
+.DS_Store
+MEMORY.md
+memory.md
+release-assets/
+*.tsbuildinfo
