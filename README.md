@@ -33,6 +33,12 @@
 
 浅色／深色主题、顶部方案切换、按秒数切换分段，让长内容也能逐段查看和修改。
 
+### 操作演示
+
+约 8 分 16 秒，中文讲解：从商品资料、脚本方案到提示词与导出的实际操作。下方为轻量播放版；需要看清更多界面细节，可[下载 1080p 高清版](https://github.com/binghe1980/ecommerce-video-prompts/releases/download/v0.5.9/product-demo-1080p.mp4)。
+
+https://github.com/user-attachments/assets/68435d83-5813-4000-aac7-a82d4f12d07f
+
 ## 三步使用
 
 **商品资料 → 脚本方案 → 提示词与导出**

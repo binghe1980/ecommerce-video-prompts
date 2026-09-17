@@ -33,6 +33,12 @@ This workbench brings those decisions into a guided flow: purchase reasons first
 
 Light and dark themes, top-level concept tabs, and time-range segment tabs help keep longer content manageable.
 
+### Product walkthrough
+
+An 8-minute 16-second walkthrough with Chinese narration, covering product information, script proposals, prompts, and export. The embedded version is optimized for quick loading; [download the 1080p version](https://github.com/binghe1980/ecommerce-video-prompts/releases/download/v0.5.9/product-demo-1080p.mp4) for finer interface details.
+
+https://github.com/user-attachments/assets/68435d83-5813-4000-aac7-a82d4f12d07f
+
 ## Three steps
 
 **Product information → Script proposals → Prompts and export**
