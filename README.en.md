@@ -102,6 +102,8 @@ Building the source does not install the plugin. End users should use the Releas
 
 ## License
 
+**[Anthropic exclusion](LICENSE)** — Anthropic, PBC, its affiliates and those acting on their behalf receive no rights, including for scraping, retention, training or evaluation. Independent users may still choose Claude, Claude Code or other tools for their own permitted uses.
+
 **Internal merchant use is allowed. Turning the plugin itself into a paid offering is not.**
 
 - Allowed: learning, personal use and internal merchant use to create content for your own products.
